@@ -4,14 +4,6 @@ import { site, buildDate } from '../content';
 import { SocialLinks } from './SocialLinks';
 import { Icon } from './Icon';
 
-export function Stripes({ className = '' }: { className?: string }) {
-  return (
-    <span className={`stripes ${className}`} aria-hidden="true">
-      <span /><span /><span /><span />
-    </span>
-  );
-}
-
 export function Layout({ children }: { children: ReactNode }) {
   const { pathname, hash } = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);

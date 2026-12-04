@@ -25,7 +25,7 @@ So this little project is a triple-win for me. It's a challenge, a chance to str
 
 This C# adaptation is based on the BASIC code for the 1974 version released by the Minnesota Educational Computing Consortium, which was re-developed from memories of the (tragically lost to posterity) 1971 university mainframe version. The code can be found in all sorts of places all over the internet. I'm hosting a copy myself [here](oregontrail.bas). I learned to program for the very first time in ZX Spectrum BASIC, so this has been quite a nostalgia trip for me!
 
-#### Functional Programming
+## Functional Programming
 
 Before we start, a couple of notes on the basics of functional programming. Why am I doing it & what does it involve?
 
@@ -45,7 +45,7 @@ Moving on now, what does it entail:
 
 Now that I've set the ground rules, it's time for us to start building a whole game this way...
 
-#### Creating the Input/Output Cycle
+## Creating the Input/Output Cycle
 
 The first bit of code to lay down is the very basic structure of the application itself
 
@@ -193,7 +193,7 @@ Request.HowMuchSpendOnMisc => state with
 }
 ```
 
-#### Improvements
+## Improvements
 
 It would be nice to think I could fix some bugs and make some improvements on the original as I carry out this project. Nothing drastic, I'm still effectively creating a port of the original code, as close to the feel of it as I can. Still I can't help finding the odd issue to fix.
 
@@ -216,7 +216,7 @@ This feels like a step far too far for this first iteration of the project. I st
 
 I think I'll most likely loop back around at the end to create a version 1.5, exclusive to the C# port, which fixes a lot of the UX issues the original had.
 
-#### Testing
+## Testing
 
 I'll wrap up with a quick look at testing for this project. The stateless approach I'm using makes unit testing extremely easy. I simply create a state which is exactly at the point I want, and the user input I'm testing, then confirm that the expected new state is returned. Simple as that. Here's an example, in which I'm using XUnit and FluentAssertions (one of my favourite Nuget packages ever):
 
@@ -252,7 +252,7 @@ public void given_the_user_enters_an_oxen_price_too_high_then_the_user_is_prompt
 
 This particular test is checking that if the user is prompted for a spend on Oxen, and they said an amount that's drastically too high, then they're told it's too much and returned to the system state that will prompt them for a spend on oxen. All of the tests in my suite so far follow this style. I'm hoping the rest of the system will be as easy.
 
-#### To follow...
+## To follow...
 
 The next step is to write out the basic turn sequence (each turn consisting of a set number of days in world time, during which there will be random events and activities for the user to perform. Unless there are any surprises, I'll probably leave out mini-games for the time being, and focus on those in a subsequent installment. The real-time hunting game sounds especially challenging to do this way.
 

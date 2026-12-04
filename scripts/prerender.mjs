@@ -36,7 +36,7 @@ write('404.html', page('/404'));
 // Redirects for old addresses
 const redirects = YAML.parse(fs.readFileSync(path.join(root, 'content', 'redirects.yaml'), 'utf8')) ?? {};
 for (const [from, to] of Object.entries(redirects)) {
-  write(fileFor(from), `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title>
+  write(fileFor(from), `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><title>Redirecting…</title>
 <link rel="canonical" href="${esc(siteUrl + to)}"><meta name="robots" content="noindex">
 <meta http-equiv="refresh" content="0; url=${esc(to)}"></head>
 <body><p>This page has moved to <a href="${esc(to)}">${esc(siteUrl + to)}</a>.</p></body></html>`);

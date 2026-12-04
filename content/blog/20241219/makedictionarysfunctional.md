@@ -11,7 +11,7 @@ I love dictionaries - they're one of my favourite features of C#, besides all th
 
 In this article, I'm going to give you a few ideas for how to get around the many shortcomings of the Dictionary, and also how to Memoise with them, without resorting to non-functional style code.
 
-#### Stop the Boom!
+## Stop the Boom!
 
 First, let's find a way to stop the dictionary exploding at the slightest sign of a problem. As they are, they're brilliant, but you need to put so much defensive code around them that you lose a lot of the benefit they bring, or else suffer a very fragile codebase.
 
@@ -102,7 +102,7 @@ Console.WriteLine(dict[5]);
 
 This version works exactly as if it were a normal dictionary when used in your codebase, and as it inherits from Dictionary, and therefore also implements IDictionary, then you should be able to pass it around without making any real changes in order to just start using it. Easy-peasy!
 
-#### Memoisation
+## Memoisation
 
 How about memoisation, how do we do that? First-off - what _is_ memoisation? Put simply, it's the idea that if you call the same function twice, with the same parameter values, the function only calculates the answer a single time - the second time it returns a cached version. Same basic idea as using a Memory Cache in .NET, but applied at a function level. It depends on the function being written in such a way that you would _expect_ the same answer back, given the same parameter values.
 

@@ -20,7 +20,7 @@ This technique pertains to a definite loop that might need to break early. Just 
 
 A Definite loop is generally implemented in Functional-style C# with a Select statement, where we transform each element of an Enumerable into a new form, but what if that's not precisely what I want? What if I want to reduce an Enumerable down to a single value? There is the inbuilt Aggregate method (of which, more in a minute) but that doesn't cover all potential cases I might want to code. This is where I have to introduce a couple of new methods into LINQ - one that has been available in F# since the beginning - Scan and FindIndex. Used in tandem, these methods can be used to replace While loops in many circumstances.
 
-#### First, Let's Aggregate
+## First, Let's Aggregate
 
 So What's a Scan? It's actually going to take me a whhile to explain, but only a few lines of code to implement. It's similar to the C# Aggregate function (known as a "Fold" in FP parlance). I'll just briefly explain an Aggregate first, since surprisingly few people seem to know about it.
 
@@ -48,7 +48,7 @@ public void Test01()
 
 Right, so that's aggregate. Scan is similar, but with a significant difference. Let me explain....
 
-#### Scan
+## Scan
 
 So, like Aggregate, Scan takes an Enumerable and iterates through it, while also holding a running total value which updates with each iteration. The big difference though is what is actually produced at the end. Instead of the final, accumulated total, the result is an array of every return from every iteration. You're basically seeing a step by step of how the final total was built. This gives me a chance to indulge in another of my favourite things - the works of legendary British singer-songwriter Kate Bush. Check out this excerpt from one of her better-known music videos:
 
@@ -128,7 +128,7 @@ Note that the number of times the iteration function is called is only 5 - becau
 
 There's another extension method we can add as well to get another bit of potential useful information out of the Scan process - FindIndex. Let's look at that now...
 
-#### FindIndex
+## FindIndex
 
 FindIndex is similar in some ways to the LINQ function "First", except that instead of getting the actual first item from the Enumerable that meets a condition, we instead just want the index reference to that element. If I were to swap the First in Test03, above it would return the index of the array that resulted from the Scan operation which meets the condition. In this case it would be 5:
 
@@ -162,7 +162,7 @@ public static int FindIndex<T>(this IEnumerable<T> @this, Func<T, bool> cond)
 
 There you have it, very easy to implement, very easy to use. It can also save you a lot of coding and effort when used in the right place.
 
-#### Conclusion
+## Conclusion
 
 We've looked at Scan and FindIndex, two extension methods taking inspiration from the library of functions available in F# and not currently in C#. They can be used to convert an array into a series of steps in an iterative process, then to interrupt that process and find a desired state within the flow. It removes the need for something like a ForEach loop with an early return, or anything else within the loop that involves reacting to a variable that's built up over the course of the iteration.
 

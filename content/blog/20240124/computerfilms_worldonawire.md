@@ -39,7 +39,7 @@ All of this strangeness comes to a head when he finds one of his colleageus, Wal
 
 What follows then is a paranoid chase, as Fred attempts to stay one step ahead of the powers that be, as seemingly the whole world, and even the laws of physics, turn against him.
 
-#### Is It Anything Like Real Computing
+## Is It Anything Like Real Computing
 
 Not as such. Of course, this is a version of the technology that these days we'd call Virtual Reality (VR), although it's based on the idea that instead of it being a playground for those of us with a headset, it exists to be lived in by virtual people, who live their lives unaware of where and what they are.
 
@@ -51,7 +51,7 @@ In many ways, the uses to which they put Simulacron - predicting the future of s
 
 More importantly, though, does it matter? That's a question I'll address in the next section...
 
-#### Is it any good?
+## Is it any good?
 
 I have very mixed feelings about this one.
 

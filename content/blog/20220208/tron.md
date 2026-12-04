@@ -17,7 +17,7 @@ Unbeknonwst to Flynn, Dillinger is taking his orders from a computer program cal
 
 With the help of a program called Tron, developed by one of Flynn's friends (a pre-Babylon 5 Bruce Boxleitner), Flynn is able to overthrow the MCP, restore peace to the computer world and fight off the MCP's chief henchman Sark (David Warner, again). And there was much rejoicing.
 
-#### Is it anything like a real computer?
+## Is it anything like a real computer?
 
 Nothing, whatsoever. It has as much in common with real IT as JRR Tolkien's Lord of the Rings does with British History. Where would I even start...
 
@@ -37,7 +37,7 @@ I'm intrigued to know what on earth this evidence of authorship Flynn expects to
 
 I'd like to make a final mention of one of my favourite details of the film. Whenver the MCP finishes a conversation, he actually says "end of line". I love that. The "end of line" character is a real thing that's used in text to shunt the next thing written after it onto the literal next line down on the screen. Strictly speaking, they're mis-using it in the film. The MCP should really be using it after every paragraph he speaks, as well as at the end of whole conversations. Honestly though, I love it too much to care. It's a wonderful little detail.
 
-#### Is it any good?
+## Is it any good?
 
 Yeah, I'd honestly say so. It has a paper-thin plot, and the magical computer world is nothing like real IT, but it's still fantastically creative. The early 80s graphic still stand up, considering it's meant to be a stylised computer world. It's integrating the real-life footage of the actors that doesn't work quite as well.
 

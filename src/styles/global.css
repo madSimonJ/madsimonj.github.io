@@ -284,7 +284,9 @@ small { font-size: 0.9em; }
 /* ---------- Prose (Markdown) ---------- */
 .prose { max-width: var(--measure); overflow-wrap: break-word; }
 .prose h2, .prose h3, .prose h4 { scroll-margin-top: 1rem; }
-.prose h4 { font-size: 1rem; color: var(--accent); }
+/* Section headings inside posts and pages: smaller than page-level h2s */
+.prose h2 { font-size: 1.25rem; color: var(--accent); }
+.prose h3, .prose h4 { font-size: 1rem; color: var(--accent); }
 .prose img { display: block; margin: 1.5rem auto; max-height: 36rem; width: auto; border: var(--px) solid var(--border); }
 .prose img[style] { min-width: min(100%, 16rem); height: auto; max-height: none; }
 .prose figure { margin: 2rem 0; }

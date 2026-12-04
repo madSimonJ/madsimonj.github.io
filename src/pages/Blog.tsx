@@ -6,8 +6,7 @@ import { Markdown } from '../components/Markdown';
 import { Comments } from '../components/Comments';
 import { NotFound } from './Pages';
 
-export function PostList({ posts: list, headingLevel = 3 }: { posts: PostMeta[]; headingLevel?: 2 | 3 }) {
-  const H = `h${headingLevel}` as 'h2' | 'h3';
+export function PostList({ posts: list }: { posts: PostMeta[] }) {
   return (
     <ul className="post-list" role="list">
       {list.map((p) => (
@@ -17,7 +16,7 @@ export function PostList({ posts: list, headingLevel = 3 }: { posts: PostMeta[];
             {p.series && <span className="post-list__series">{p.series}</span>}
             {p.draft && <span className="badge">Draft</span>}
           </p>
-          <H className="post-list__title"><Link to={p.path}>{p.title}</Link></H>
+          <h3 className="post-list__title"><Link to={p.path}>{p.title}</Link></h3>
           {p.description && <p className="post-list__description">{p.description}</p>}
         </li>
       ))}

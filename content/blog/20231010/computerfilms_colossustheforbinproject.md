@@ -20,7 +20,7 @@ This is the fifth of these reviews I've made now, and all of the previous exampl
 
 On the face of it, it looks like yet _another_ film about a mad computer that wants to - wait for it - take over the world. Let's have a look and see whether this one is actually any more than just that....
 
-#### The Plot
+## The Plot
 
 Doctor Charles Forbin has headed a project to create a massive super-computer (Colossus), built under a mountain in the US and protected by so many safeguards that it's impossible to tamper with it once set in motion. The idea the US government has it to turn over all of their country's offesive and defensive capabilities over to the machine, and thus benefit from perfect, unobjective protection.
 
@@ -30,7 +30,7 @@ Colossus and Guardian communicate and rapidly improve each others capabilities t
 
 There are attempts by Doctor Forbin and others to neutralise Colossus, but they ultimately come to nothing. The film ends with the human race facing total subjugation by Colossus - which Colossus is doing in the name of ending all wars, the purpose for which it was designed.
 
-#### Is it anything like a real AI?
+## Is it anything like a real AI?
 
 Yes, and no. One thing that's really quite wrong is the idea of Colossus as some sort of "universal" machine - one that can do and think about any and all tasks. A machine with something of a personality of its own. In the real world, there's no reason whatsoever why you'd do that - except perhaps as a slightly philosophical experiment. The reality of AI these days is that every application is designed with a single purpose in mind, for which it is tuned optimally to do. If you've made an AI app for detecting the presence of parcels in your house's doorbell camera, there's no reason why you'd also make it capable of any other task, like turning the heating on in the house.
 
@@ -44,7 +44,7 @@ Like with Desk Set, which I covered in Part One it's nice to see a computer team
 
 The idea of a computer whose control over a compound is so complete that it can even tap into all of the security cameras and everything to grant it complete survailance and thus total control over everyone inside is actually surprisingly precient. Granted there haven't been any actual maniachal AIs of this sort, but that level of surveilance is now possible with large-scale use of internet ready cameras and other devices. Colossus appearing in the 21st century, now would probably find it even easier to control everyone, everywhere. The idea of computing devices resulting in a total lack of privacy probably seemed outlandish in the late 60s when this was filmed, but now it's a daily reality. In fact, these days Colossus probably wouldn't need to bother with threats of nuclear holocaust to get someone to do what it wants, with full access to every detail of your life via the internet there's probably far worse, far more personal things it could do than simply kill you.
 
-#### Is it Any Good?
+## Is it Any Good?
 
 Categorically, yes! This is probably the most enjoyable film I've watched on this series so far.
 

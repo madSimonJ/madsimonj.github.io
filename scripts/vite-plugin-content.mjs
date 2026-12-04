@@ -14,7 +14,7 @@ import { Marked } from 'marked';
 import { markedHighlight } from 'marked-highlight';
 import hljs from 'highlight.js';
 
-export const slugify = (text) =>
+const slugify = (text) =>
   String(text).toLowerCase().replace(/<[^>]+>/g, '').replace(/&[a-z]+;/g, '')
     .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 
@@ -50,7 +50,7 @@ const normaliseDates = (obj) => {
   return obj;
 };
 
-function compileMarkdown(file, metaOnly) {
+function compileMarkdown(file, metaOnly, isBuild) {
   const source = fs.readFileSync(file, 'utf8');
   const { data, content } = matter(source);
   const frontmatter = normaliseDates({ ...data });
@@ -70,15 +70,14 @@ function compileMarkdown(file, metaOnly) {
   }
 
   let html = '';
-  if (!metaOnly) {
+  // Draft posts are visible in `npm run dev` only, so their text is left out of the published site.
+  if (!metaOnly && !(isBuild && frontmatter.draft)) {
     html = marked.parse(content);
     html = html.replace(/(<img\b[^>]*?\bsrc=")([^"]+)(")/gi, (m, a, src, b) => (isLocalAsset(src) ? a + assetRef(src) + b : m));
     html = html.replace(/(<a\b[^>]*?\bhref=")([^"]+)(")/gi, (m, a, href, b) => (isLocalAsset(href) ? a + assetRef(href) + b : m));
     html = html.replace(/<img\b(?![^>]*\bloading=)/gi, '<img loading="lazy" decoding="async"');
     // Wide tables scroll sideways on small screens instead of breaking the layout.
     html = html.replace(/<table>/g, '<div class="table-scroll"><table>').replace(/<\/table>/g, '</table></div>');
-    const words = content.replace(/```[\s\S]*?```/g, '').split(/\s+/).filter(Boolean).length;
-    frontmatter.readingMinutes = Math.max(1, Math.round(words / 220));
   }
 
   // Front matter fields are whole values; HTML references sit inside a string literal.
@@ -92,14 +91,16 @@ function compileMarkdown(file, metaOnly) {
 }
 
 export default function contentPlugin() {
+  let isBuild = false;
   return {
     name: 'mollycode-content',
     enforce: 'pre',
+    configResolved(config) { isBuild = config.command === 'build'; },
     load(id) {
       const [file, query = ''] = id.split('?');
       if (file.endsWith('.md')) {
         this.addWatchFile(file);
-        return compileMarkdown(file, /(^|&)meta\b/.test(query));
+        return compileMarkdown(file, /(^|&)meta\b/.test(query), isBuild);
       }
       if (/\.ya?ml$/.test(file)) {
         this.addWatchFile(file);
@@ -109,5 +110,3 @@ export default function contentPlugin() {
     },
   };
 }
-
-export { compileMarkdown, path };

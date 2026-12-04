@@ -17,7 +17,7 @@ _Introduction_
 
 In the year 2001 I was going through university, planning to one day become a Software Engineer and turn my hobby into something I could actually make money from (spoiler: I did!). It was about this time that I rented the film Swordfish for some Saturday night entertainment from a DVD rental place (remember those?). I wasn't a professional techie back then, but even then I found the depiction of software developers in this film a little puzzling. Looking back on it now, a few decades into the profession and it's still pretty mind-boggling. It's probably about as close to real software development as Vertical Limit is to mountain climbing (that's the one where they're climbing with cannisters of Nitroglycerin on their backs, so there're plenty of explosions in the mountain climbing film). Let's have a look at it, and see if I can pick apart what's up with this particular entry...
 
-#### The Plot
+## The Plot
 
 Hugh Jackman is Stanley Jobson - a former hacker, now forbidden from going anywhere near a computer under the terms of his parole. He wants to re-unite with his daughter, who's still in the custody of his ex-wife. The film goes through a tedious amount of time hammering that he loves his daughter, but his ex-wife appears to be neglecting her. He's contacted by Gabriel Shear (John Travolta) who is prepared to offer him a vast sum of money to write a piece of software to syphon a heap of US government money into Gabriel's account.
 
@@ -27,7 +27,7 @@ Halle Barry is in it too, playing an undercover DEA agent. Except she isn't. The
 
 Also, I'm not sure they ever actually explain why on earth the film is called Swordfish.
 
-#### Is it anything like a real hacking?
+## Is it anything like a real hacking?
 
 Not really.
 
@@ -107,7 +107,7 @@ Oh, and that text around the funky 3d diamond thing? It's some sort of Linux she
 
 The final bit of computer fun is the sequence in with Jobson puts together his code with his "Worm Generator". What we see on screen is some random 3d graphics that bear no resemblence to what he's doing, but what I like is how he alternates between shouting at his screen in frustration, and smiling exstatically when things are working. I can absolutely attest that real coding does feel a lot like that some times.
 
-#### Is it Any Good?
+## Is it Any Good?
 
 Erm...no, not really. It's pretty incoherent to be honest. Travolta is obviously having a lot of fun with his part. Hugh Jackman is pretty invested in his character too. Halle Berry is...in the film. The plot is pretty thin, though.
 

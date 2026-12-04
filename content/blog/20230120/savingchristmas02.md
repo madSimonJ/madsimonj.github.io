@@ -15,13 +15,13 @@ In part one we looked at ways to use functional-style code to replace loops with
 
 There simply isn't any way to use a LINQ Select statement to handle an indefinite loop. A Select is predicated on the idea that you have a _definite_ set of stuff, and the Select will start at the beginning and move on to the end. Isn't it? _Isn't_ it? Well...keep on reading...
 
-#### The Problem
+## The Problem
 
 This time I'm going to focus on a single problem and demonstrate the various options that're available to us to solve it. [Day 12](https://adventofcode.com/2022/day/12) of 2022's advent series was one of the harder puzzles I encountered. It's about trying to find an optimal route up a mountain, where there is a fixed amount of vertical distance that is permitted to be traversed per step. In effect, it's about trying to find an optimal path through a network of connected nodes. I'm not going to put the whole of my solution up in this article. It's [here](https://github.com/madSimonJ/AdventOfCode2022/blob/main/xmas/Day12c.cs) if you want to have a look at it in all its glory, instead I just want to focus on one element - the part that requires an indefinite loop
 
 The essence of how to solve this puzzle is to start on the end square, assign that a value of 0. Then each of its neighbours get assigned a value of 1, then theirs a value of 2 and so on. The value on each square is equal to the lowest value neighbour it has minus 1. This process continues until the start square is reached, and it is assigned a value. The value of the start square is the minimum distance required to trave from there to the end square
 
-#### Option 1 - Recursion
+## Option 1 - Recursion
 
 I'm mentioning Recursion only in passing, since it's the classical solution to this problem. For those that haven't encountered it before - recursion is a function that calls itself with modified parameters until a pre-determined condition is met, at which point a solid return value comes back instead of another function call. In purer functional languages like F#, this sort of thing is not a problem, there are memory optimisation features in play that allow you to do it safely. In c# however, there is a massive memory overhead.
 
@@ -31,7 +31,7 @@ Because of this, in the C# world, I don't recommend touching recursion at all, n
 
 Remember - friends don't let friends use recursion.
 
-#### Option 2 - Trampolining
+## Option 2 - Trampolining
 
 This option - Trampolining - is probably the easiest and safest to implement. I'm not going lie though, it's a bit of a cheat. My implementation is an extension method called IterateUntil. It starts with an object that represents the state of the loop and takes two parameters: a Func delegate to convert the old state into an updated version, a Func delegate that checks the current state to see whether the loop should end yet or not. In my answer to the Day 15 puzzle, it looks like this:
 
@@ -108,7 +108,7 @@ Until then, this is one of the most optimal solutions you can manage. Performanc
 
 There is one more solution you can try too. It's quite a bit more work, but it does give you a few more options compared to trampolining.
 
-#### Option 3 - Custom Enumerable
+## Option 3 - Custom Enumerable
 
 The last, and wildest, option you can consider is creating your own implementation of the Enumerable interface and putting your own logic behind the scenes to control it's looping behaviour. The actual implementation of an Enumerable is simple, it's a tiny class that requires an Enumerator to be returned. It's the Enumerator that does all the work behind the scenes while iterating through an Enumerable:
 
@@ -208,7 +208,7 @@ var results = c.Take(10);
 
 Any LINQ operation can be applied to this custom Enumerable. Whatever you'd like to do with the Enumerable you can - provided it's in LINQ.
 
-#### Conclusion
+## Conclusion
 
 I looked at 3 different ways to solve the problems of Indefinite loops in Functional C#. These were presented in ascending order of difficulty to implement
 

@@ -18,7 +18,7 @@ _Introduction_
 
 Once, many years ago, when I was about 17 years old and doing a Computing A-level (that's a UK academic qualification we typically get at the age of 18) we were told that for the end of the semester we'd be treated to an easy day of watching a film, but it would have to have something to do with computers. This was the year 2000, and the folks in my class were all eagerly anticipating a chance to sit and watch the Keanu Reeves epic, The Matrix, which had only recently come out. Instead, our teacher looked slighly confused at this suggestion (having never heard of the film!) and pulled out a VHS copy of a Sandra Bullock conspiracy thriller - The Net. This then, was how our last class of the semester was spent. Was it worth it? Let's take a look...
 
-#### The Plot
+## The Plot
 
 Sandra Bullock plays Angela Bennett, a reclusive software developer (possibly, I'm not sure it's ever exactly spelled out what she does) who works from home, and has no real-life friends and a Mum with Alzheimer's-like symptoms. Things are all turned upside-down for her after one of her colleagues inadvertently discovers what appears to be a backdoor into secure systems via an innocuous piece of software called "Mozart's Ghost". Not only doesher colleague's flight crash mysteriously, but she finds herself the target of a shifty-looking English guy (because as Hollywood knows, we're all a bit shifty) who attempts to steal the software and then kill her.
 
@@ -26,7 +26,7 @@ After a narrow escape, she returns to find that there has been tampering with al
 
 After much hiding and unsuccessfully trying to get aid from the few people aware of her true identity, she finally finds a way to turn the tables on her persuers at an Apple Mac conference in San Franciso, and is able to reclaim her old life and return home.
 
-#### Is it Anything Like Real Computing?
+## Is it Anything Like Real Computing?
 
 Well, for a start, how unrealistic is it to think that someone could be a productive member of a big IT company and work entirely from home, to the point that they've never even been seen in the office. I mean that's absolutely...erm...hmm...
 
@@ -40,17 +40,17 @@ There are several things that do puzzle me about the film, though. What exactly 
 
 It's also unclear what the purpose of the Mozart's Ghost app is, and how it's intended to be used. Was it created by the conspiracy? Were they going to use copies of this innocuous app, which allows them to listen to gnarly 90s-style rock guitar noodling as they hack around the internet? Presumably. If that's the case, how on earth did it end up being debugged at a big software development company in LA. Couldn't the crooks afford themselves a few contractors to get the job done privately? The only other app we see Angela work on in the film is Castle Wolfenstein 3D which we're led to believe one of her clients developed. What on earth does her company do?!?
 
-<figure><img src="thenet01.png"><figcaption>See - Sandra Bullock is the true genius behind Castle Wolfenstein!</figcaption></figure>
+<figure><img src="thenet01.png" alt="Angela at her desk with Wolfenstein 3D running on her monitor"><figcaption>See - Sandra Bullock is the true genius behind Castle Wolfenstein!</figcaption></figure>
 
 The only actual fix we do is to identify that the version of Wolfenstein she's been sent it infected (somehow!) with a virus, which she proceeds to remove with some sort of low-level code editor which allows her to mess with what looks like machine code. If this is a product her client is developing, a simple re-compile from source would have done. Otherwise, downloading a fresh copy of the executable from the supplier would do just as nicely. The film needs her to have a destructive virus for later though, which is why this scene exists. Because her colleague improbably collects viruses. For some reason. To make things stranger, this virus is activated by pressing the ESC key. Who developed this, and was it just for giggles? I can only assume so.
 
 She follows up her virus-scan victory by going to a website (with the slightly mangled url "//httporder.pizza.net") to order herself a home delivery of pizza. That must've seemed like craziness in the mid-90s, but now...once again, we've finally caught up with this film
 
-<figure><img src="thenet02.png"><figcaption>What a silly idea. It'll never catch on</figcaption></figure>
+<figure><img src="thenet02.png" alt="The Pizza.Net order form on screen, asking for name, address and phone"><figcaption>What a silly idea. It'll never catch on</figcaption></figure>
 
 If the virtual Pizza weren't enough, to show just how wierd and disconnected she is, she also has a computer app that turns her monitor into a replica of a nice, rawing fire. Nearly every streaming platform around offers these in a variety of themes now.
 
-<figure><img src="thenet03.png"><figcaption>Nor this. What were they thinking!</figcaption></figure>
+<figure><img src="thenet03.png" alt="A monitor in a dark room showing a crackling fireplace"><figcaption>Nor this. What were they thinking!</figcaption></figure>
 
 Her pizza of choice appears to be anchovies with a side-order of M&Ms. I can't decide whether that's awful or genius. Answers on a postcard with your opinions, please.
 
@@ -60,7 +60,7 @@ Why go to these lengths to get to her in any case? Why not just killer her? That
 
 My favourite bit of strangeness is where she logs onto the "Swiss Internet", which she does via a website that comes complete with a CLI and a welcome sign in French beside a Swiss flag. I wish it really were that easy and friendly!
 
-<figure><img src="thenet04.png"><figcaption>The British internet probably has a picture of the King at a laptop or something</figcaption></figure>
+<figure><img src="thenet04.png" alt="A laptop showing the L'Internet Suisse welcome page with a Swiss flag and Bienvenue"><figcaption>The British internet probably has a picture of the King at a laptop or something</figcaption></figure>
 
 I also wonder about the UI that the conspiracy guys have designed for themselves. It's accessibly by entering a single, global password. There's no user account system. You know the password, you've got full admin access. They don't have any method to close user accounrs or even know who's using the system. When Angela is doing just that half-way through the film, the baddies know _someone_ is in the system, and only guess it's her. How are they planning to administer this? It also appears to remember the last document you viewed since your last visit - and since there's only effectively a single user for the sytem, that means you see whatever the last user was up to. In Angela's case, she immediately sees the incriminating evidence that was used to induce a politiician to commit suicide. It doesn't even close documents down after you log off! Very poor UX on this system. No wonder they needed a software house to have a look at it.
 
@@ -68,13 +68,13 @@ What puzzles me further about the Mozart's Ghost thing is that after Angela logs
 
 Another misunderstanding about computer terminology comes shortly after this scene. She uses the "whois" command in a unix shell to identify the real names of the folks she's chatting with online.
 
-<figure><img src="thenet05.png"><figcaption>Iceman is actually a 12-year old girl posing as a man. Did this film also predict gender fluidity?</figcaption></figure>
+<figure><img src="thenet05.png" alt="A Unix shell showing WHOIS ICEMAN: name Kelly Mann, age 12"><figcaption>Iceman is actually a 12-year old girl posing as a man. Did this film also predict gender fluidity?</figcaption></figure>
 
 In real life the "whois" command is used to find out who's registered as the owner of a given URL - which is entirely public information. One of the features of the internet - for better or worse - is that true anonymity isn't all that hard to achieve. There's no way she should be able to do this. Unless she's written her own program that hacks into government databases to fetch this from IP addresses. In which case, why didn't the conspiracy come to her in the first place, she's obviously already able to do the stuff they're trying to do themselves! The plot literally doesn't move without this scene though, which is probably why it exists.
 
 The final bit of strangeness is that she realises the secret information she needs can only be accessed with access to her work Mainframe, which requires her to finally go on-prem. In the film, she simply walks into her office without any worry about security. No need for ID badges, or even a login to her workstation. She simply strolls in and starts hacking. With security practices that bad, it's no wonder the company is infiltrated by evil hackers.
 
-#### Was it a good film?
+## Was it a good film?
 
 Sure, it's a bit of fun. Back in the mid-90s, paranoid, conspiracy thrillers were all the rage. There were loads being made. This isn't even the first that involved someone having their identity erased, I can think of at least a couple of other instances of this exact storyline. Not having seen one of these sorts of films in a long time, it's a nice blast of nostalgia. It's also amusing to look at all of the "high tech" computers at work 30 years on.
 

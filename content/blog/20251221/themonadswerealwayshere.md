@@ -9,7 +9,7 @@ _Done as part of the [C# Advent](https://www.csadvent.christmas/)_
 
 If you ask most people what a Monad is...actually, bad start. Most people aren't in IT. They'd just get confused and ask if you wanted sugar in that coffee or not. OK, if you ask most developers what a Monad is...you'd likely get a similar reaction, if I'm honest. Relatively few people know what one is, what you do with it, or why you should care. But - what if I were to tell you that not only are they useful, not only does C# support them, but they've been in C# for decades already! Don't believe me? Well, follow me...
 
-#### What is a Monad?
+## What is a Monad?
 
 Let's addres the monadic elephant in the room first - what is it? Let me try explaining with a parable.
 
@@ -23,7 +23,7 @@ You see?
 
 A monad is something that is passed a function which could have all sorts of unforseen consequences when it executes - like an unhandled exception, and allows it to run safely. Then lets you decide what to with the results. There are loads of different oness with different purposes. The Result and Either monads are mostly about trapping unhandled exceptions & preventing them from leaking outside the execution environment. The Opion or Maybe monad is about trapping nulls, so the null reference exeption does't happen. There are more too, but these - at least in a C# concept are among the more useful.
 
-#### Let's Make a Monad
+## Let's Make a Monad
 
 Just to show you how it's done, here's one of the simplest and most useful monads you could make. Result. It has one input - a function. It outputs either one of two possible objects - Success (the function worked) or Failure (it exploded and leaked gingerbread powder everywhere). First thing we need is something to return and for that we need a static class and a bit of inheritance:
 
@@ -159,7 +159,7 @@ In this scenario we'vve gone from Name -> Success&lt;Name> -> Failure&lt;int> ->
 
 So, what are those monads already in C#? First we need to understand how a monad is officially defined...
 
-#### The Laws of the Monad
+## The Laws of the Monad
 
 There are three "laws" that define a monad. Don't bother looking up how they look in text books, it's very maths-heavy and makes for grim reading. I'll explain them to you in C# terms here:
 
@@ -212,7 +212,7 @@ Any calls now to a function that would return Result&lt;T> won't result in a Res
 
 What then in C# already does this?
 
-#### Go on, Where Are They Then?
+## Go on, Where Are They Then?
 
 Strictly speaking there is only a single monad already in C# - and that's Enumerable! Let me show you how:
 

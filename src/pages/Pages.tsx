@@ -6,7 +6,7 @@ import {
 import { Seo } from '../components/Seo';
 import { Markdown } from '../components/Markdown';
 import { SocialLinks } from '../components/SocialLinks';
-import { Stripes } from '../components/Layout';
+import { Stripes } from '../components/Stripes';
 import { PostList } from './Blog';
 
 function PageHeader({ title, kicker }: { title: string; kicker?: string }) {
@@ -101,7 +101,8 @@ export function Contact() {
 }
 
 // ---------- Talks ----------
-function TalkGrid({ limit }: { limit?: number }) {
+function TalkGrid({ limit, headingLevel = 3 }: { limit?: number; headingLevel?: 2 | 3 }) {
+  const H = `h${headingLevel}` as const;
   return (
     <ul className="card-grid" role="list">
       {talks.slice(0, limit).map((t) => (
@@ -112,7 +113,7 @@ function TalkGrid({ limit }: { limit?: number }) {
             <div className="card__image card__image--placeholder" aria-hidden="true"><Stripes /></div>
           )}
           <div className="card__body">
-            <h3 className="card__title"><Link to={`/talks/${t.slug}`}>{t.title}</Link></h3>
+            <H className="card__title"><Link to={`/talks/${t.slug}`}>{t.title}</Link></H>
             <p>{t.summary}</p>
             {t.presentedAt.length > 0 && (
               <p className="card__meta">Presented {t.presentedAt.length} time{t.presentedAt.length === 1 ? '' : 's'}</p>
@@ -131,7 +132,7 @@ export function Talks() {
       <Seo path="/talks" title={page.title} description={page.description} />
       <PageHeader title={page.title} />
       <Markdown html={page.html} />
-      <TalkGrid />
+      <TalkGrid headingLevel={2} />
     </article>
   );
 }

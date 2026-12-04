@@ -21,7 +21,7 @@ The very basic plot is one that'll most likely seem familiar to anyone that watc
 
 In our case, Sumner/Tracy has been brought in to computerise the office Hepburn/Watson works for, and she thinks he's there to make everyone redundant, but in reality he's there to provide a tool to help them in the big company merger & upscale that's coming.
 
-#### Is it any good?
+## Is it any good?
 
 It's OK. There honestly aren't any surprises, and the stakes never feel very high. It's only a short film, though, so it's not like it's over-stretched or anything. The leads are great, though. Katherine Hepburn is always an incredible screen presence. There's a scene towards the end where she has to slowly break down into tears while receiting the words to The Night Before Christmas over the phone. It's a phenominal bit of acting. Spencer Tracy is his charming best as the slightly bumbling Sumner, and game to appear a little rediculous here and there.
 
@@ -29,7 +29,7 @@ It's nice, gentle, easy viewing. Unlikely to offend anyone, and it passes the ti
 
 The light nature of the film aside, it's charming, and enjoyable enough to watch. I'm not sure I'd ever bother to watch it again, but I'm glad I did see it this once.
 
-#### What about the Computer?
+## What about the Computer?
 
 Here she is, in all her glory:
 
@@ -59,6 +59,6 @@ An additional amusing detail is that EMERAC is sensitive to particulate matter i
 
 Despite the film's age, and how new Computers must have been at the time as a concept, this is close to being one of the most accurate depictions of Computing in Hollywood history
 
-#### To Follow...
+## To Follow...
 
 I'm aiming to do one of these reviews a month. I'll try and vary it with newer and older films, more serious and sillier. Please leave a comment if you have a particular love for War Games (which I've actually never seen) or Superman III or whatever....
