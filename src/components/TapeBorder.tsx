@@ -7,11 +7,15 @@ const PILOT = 2168; // half-wave of the pilot tone: the slow red/cyan bands
 const BIT0 = 855; // half-wave of a 0 bit
 const BIT1 = 1710; // half-wave of a 1 bit
 const SECOND = 3_500_000;
+const SPEED = 0.75; // a touch slower than a real Spectrum, so the stages are easier to see
 
 type Pulse = { t: number; colours: [string, string] };
 
-/** The sound a tape makes as the border sees it: pilot tone, a short header, a pause, then the data block. */
-function* tape(c: Record<'red' | 'cyan' | 'blue' | 'yellow', string>): Generator<Pulse> {
+/**
+ * The sound a tape makes as the border sees it: pilot tone, a short header, a pause, then the data block,
+ * which carries on for ever. With `intro` false it goes straight to the data.
+ */
+function* tape(c: Record<'red' | 'cyan' | 'blue' | 'yellow', string>, intro: boolean): Generator<Pulse> {
   const pilot = (seconds: number) => Array.from({ length: Math.round((seconds * SECOND) / PILOT) }, () => ({ t: PILOT, colours: [c.red, c.cyan] as [string, string] }));
   function* data(bytes: number) {
     for (let i = 0; i < bytes * 8; i++) {
@@ -20,16 +24,19 @@ function* tape(c: Record<'red' | 'cyan' | 'blue' | 'yellow', string>): Generator
       yield { t, colours: [c.blue, c.yellow] as [string, string] };
     }
   }
-  yield* pilot(1.2);
-  yield* data(19);
-  yield { t: 0.25 * SECOND, colours: [c.red, c.red] };
-  yield* pilot(0.6);
-  yield* data(300);
+  if (intro) {
+    yield* pilot(1.2);
+    yield* data(19);
+    yield { t: 0.25 * SECOND, colours: [c.red, c.red] };
+    yield* pilot(0.6);
+  }
+  for (;;) yield* data(64);
 }
 
 /**
- * Wraps the home page "screen" in a Spectrum border that plays the tape-loading stripes once per visit,
- * then settles on the static rainbow border drawn in CSS. Skipped for people who prefer reduced motion.
+ * Wraps the home page "screen" in a Spectrum border that plays the tape-loading stripes: the full sequence
+ * on the first visit of a session, then the blue/yellow data stripes on a loop (straight away on later visits).
+ * People who prefer reduced motion see the static rainbow border drawn in CSS instead.
  */
 export function TapeBorder({ children }: { children: ReactNode }) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -39,12 +46,12 @@ export function TapeBorder({ children }: { children: ReactNode }) {
     const ctx = canvas?.getContext('2d');
     if (!canvas || !ctx) return;
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    if (sessionStorage.getItem('mollycode-loaded')) return;
+    const intro = !sessionStorage.getItem('mollycode-loaded');
     sessionStorage.setItem('mollycode-loaded', '1');
 
     const css = getComputedStyle(document.documentElement);
     const colour = (name: string) => css.getPropertyValue(`--zx-${name}`).trim();
-    const pulses = tape({ red: colour('red'), cyan: colour('cyan'), blue: colour('blue'), yellow: colour('yellow') });
+    const pulses = tape({ red: colour('red'), cyan: colour('cyan'), blue: colour('blue'), yellow: colour('yellow') }, intro);
 
     let current = pulses.next();
     let left = current.done ? 0 : current.value.t;
@@ -54,7 +61,7 @@ export function TapeBorder({ children }: { children: ReactNode }) {
     let owed = T_FRAME; // T-states of tape still to play; drawn one 50 Hz frame at a time whatever the screen's refresh rate
 
     const tick = (now: number) => {
-      owed += ((now - last) / 1000) * SECOND;
+      owed += ((now - last) / 1000) * SECOND * SPEED;
       last = now;
       // If the browser is running slowly, skip the frames it missed and only draw the latest one.
       while (owed >= T_FRAME && !current.done) { owed -= T_FRAME; draw(owed < T_FRAME); }
