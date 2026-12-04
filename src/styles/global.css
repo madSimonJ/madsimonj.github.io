@@ -333,7 +333,10 @@ pre code { font-family: inherit; background: none; padding: 0; }
 .media { display: grid; gap: 1.5rem 2.5rem; align-items: start; }
 .media__image { display: block; max-width: 22rem; }
 .media__image img, .page-image { display: block; width: 100%; height: auto; border: var(--px) solid var(--border); image-rendering: auto; }
+/* The About picture is a full 256x192 Spectrum screen: show it above the text, at up to 2x scale. */
 .page--about .page-image { image-rendering: pixelated; }
+.page--about .media__image { max-width: calc(512px + 2 * var(--px)); }
+.page--about .media:has(.media__image) { grid-template-columns: 1fr; }
 @media (min-width: 52rem) {
   .media:has(.media__image) { grid-template-columns: minmax(14rem, 22rem) 1fr; }
 }
