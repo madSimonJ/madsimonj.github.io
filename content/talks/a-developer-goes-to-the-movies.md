@@ -2,7 +2,10 @@
 title: "A Developer Goes to the Movies"
 order: 17
 summary: "A whistle-stop tour of how films have portrayed software developers over the years."
-presentedAt: []
+presentedAt:
+  - { event: Appdevcon 2024, url: "https://appdevcon.nl/", location: "Amsterdam, The Netherlands", when: 15th March 2024 }
+  - { event: Techorama 2024 Belgium, url: "https://www.techorama.be/", location: "Antwerp, Belgium", when: 7th May 2024 }
+  - { event: DevConf 2024, when: October 2024 }
 ---
 As well as being a full-time software developer, I'm also a huge film buff. I love films from any number of countries, eras and genres. One of my favourite things though, is when Hollywood decide to make a film touching on my day job - that is, a film that's about software development.
 

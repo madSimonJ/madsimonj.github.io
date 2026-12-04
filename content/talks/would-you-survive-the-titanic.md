@@ -2,7 +2,11 @@
 title: "\"Would YOU Survive the Titanic?\", with ML and .NET"
 order: 14
 summary: "Machine learning in Visual Studio with C# and ML.NET, tackling Kaggle's Titanic Challenge."
-presentedAt: []
+presentedAt:
+  - { event: Global Azure London 2024, url: "https://globalazure.net/", location: "London, UK", when: 19th April 2024 }
+  - { event: Øredev 2024, url: "https://oredev.org/", location: "Malmö, Sweden", when: 6th November 2024 }
+  - { event: Techorama 2025 Belgium, url: "https://www.techorama.be/", location: "Antwerp, Belgium", when: 27th May 2025 }
+  - { event: NDC Copenhagen Developers Festival 2025, url: "https://cphdevfest.com/", location: "Copenhagen, Denmark", when: 10th September 2025 }
 ---
 One of Microsoft's relatively less well-known projects is ML.net, which is in fact a powerful & easy to use SDK for adding machine learning capabilities into your codebase with a few mouse clicks.
 
