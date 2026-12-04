@@ -245,7 +245,6 @@ small { font-size: 0.9em; }
 /* Stripes sit in the bottom-right corner, below the title, and the text stays on top of them. */
 .hero__stripes { position: absolute; right: 4%; bottom: -5%; height: 45%; font-size: clamp(1rem, 4cqi, 3rem); }
 .hero__prompt, .hero__title, .hero__name, .hero__tagline { position: relative; z-index: 1; }
-.hero__socials { margin-top: 1.5rem; }
 
 /* The flashing Spectrum cursor (FLASH swaps ink and paper about 1.5 times a second) */
 .cursor {
@@ -422,7 +421,7 @@ pre code { font-family: inherit; background: none; padding: 0; }
 
 /* ---------- Print ---------- */
 @media print {
-  .site-header, .site-footer, .post__footer, .skip-link, .hero__socials { display: none; }
+  .site-header, .site-footer, .post__footer, .skip-link { display: none; }
   body { background: #fff; color: #000; }
   pre { box-shadow: none; white-space: pre-wrap; }
   a { color: #000; }

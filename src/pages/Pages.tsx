@@ -42,7 +42,6 @@ export function Home() {
             <Stripes className="hero__stripes" />
           </div>
         </TapeBorder>
-        <SocialLinks variant="keys" className="hero__socials" />
       </section>
 
       <section className="section" aria-labelledby="latest-posts">
