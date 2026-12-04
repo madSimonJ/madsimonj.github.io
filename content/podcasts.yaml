@@ -1,0 +1,30 @@
+# Podcast appearances. Add new episodes anywhere; the page sorts them newest first.
+intro: >-
+  As of {year}, I've been lucky enough to end up on a episodes of some of the absolutely brilliant .NET and tech podcasts that are out there on your favourite podcast client. Thanks to everyone involved for these!
+
+episodes:
+  - podcast: .NET Core Podcast
+    episode: 52
+    title: Functional C# with Molly Painter
+    date: 2020-05-29
+    url: https://dotnetcore.show/episode-52-functional-csharp-with-simon-painter/
+  - podcast: The Unhandled Exception Podcast
+    episode: 6
+    title: The DDD Conferences
+    date: 2021-12-05
+    url: https://unhandledexceptionpodcast.com/posts/0006-ddd/
+  - podcast: The Unhandled Exception Podcast
+    episode: 9
+    title: Functional C# with Molly Painter
+    date: 2021-01-03
+    url: https://unhandledexceptionpodcast.com/posts/0009-simonpainter/
+  - podcast: Adventures in .NET
+    episode: 95
+    title: Let's Get Functional
+    date: 2021-11-16
+    url: https://adventuresindotnet.com/letsgetfunctional-net095?t=0
+  - podcast: .NET Rocks!
+    episode: 1832
+    title: Functional C# With Molly Painter
+    date: 2023-02-09
+    url: https://www.dotnetrocks.com/details/1832

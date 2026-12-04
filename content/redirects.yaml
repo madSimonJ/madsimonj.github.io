@@ -1,0 +1,10 @@
+# Old addresses that should keep working. Each one gets a tiny page that forwards to the new address.
+/appearances: /upcoming
+/gallery: /about
+/oregontrail: /talks/oregon-trail
+/steganography: /talks/steganography
+/SolidPrinciplesIn5Nightmares: /talks/solid-principles-in-5-nightmares
+/PrideAndPrejudiceAndCSharp: /talks/pride-and-prejudice-and-csharp
+/functionalcsharp: /talks/functional-csharp
+/hackingcsharp: /talks/hacking-csharp
+/functionaljavascript: /talks/functional-javascript

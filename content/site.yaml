@@ -1,0 +1,35 @@
+# Site-wide settings. Edit this file to change the name, navigation or social links.
+
+title: Mollycode
+author: Molly Painter
+tagline: Because good code is art.
+description: Mollycode is the website of Molly Painter - developer, conference speaker, author of O'Reilly's Functional Programming with C#, and blogger.
+# The public address of the site, used for canonical links, the RSS feed and the sitemap.
+url: https://www.thecodepainter.co.uk
+language: en-GB
+
+# Main menu, in order. `path` must match a page route.
+nav:
+  - { label: About, path: /about }
+  - { label: Talks, path: /talks }
+  - { label: Podcasts, path: /podcasts }
+  - { label: Upcoming, path: /upcoming }
+  - { label: Blog, path: /blog }
+  - { label: Book, path: /book }
+  - { label: Contact, path: /contact }
+
+# Social links appear in the header, on the home page, in the footer and on the contact page.
+# `icon` is one of: email, github, linkedin, x, instagram, reddit, bluesky, mastodon, youtube, coffee, rss.
+# Set `header: true` for the ones shown in the top bar on large screens.
+socials:
+  - { label: Email, icon: email, url: "mailto:info@thecodepainter.co.uk", header: true }
+  - { label: GitHub, icon: github, url: "https://github.com/madSimonJ", header: true }
+  - { label: LinkedIn, icon: linkedin, url: "https://www.linkedin.com/in/simon-painter-45a05217/", header: true }
+  - { label: X (Twitter), icon: x, url: "https://twitter.com/madSimonJ", header: true }
+  - { label: Instagram, icon: instagram, url: "https://www.instagram.com/simon_j_painter/" }
+  - { label: Reddit, icon: reddit, url: "https://www.reddit.com/user/madSimonJ" }
+  - { label: Buy Me A Coffee, icon: coffee, url: "https://www.buymeacoffee.com/thecodepainter" }
+
+# Blog comments use Disqus, loaded only when a reader asks for them. Remove the shortname to turn comments off.
+comments:
+  disqusShortname: https-www-thecodepainter-co-uk-blog

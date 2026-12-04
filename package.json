@@ -1,0 +1,39 @@
+{
+  "name": "mollycode",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Mollycode - the website of Molly Painter",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
+    "preview": "vite preview",
+    "new-post": "node scripts/new-post.mjs",
+    "assets": "node scripts/build-assets.mjs",
+    "optimise-images": "node scripts/optimise-images.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "gray-matter": "^4.0.3",
+    "highlight.js": "^11.12.0",
+    "marked": "^18.4.0",
+    "marked-highlight": "^2.2.4",
+    "opentype.js": "^2.0.0",
+    "sharp": "^0.35.6",
+    "simple-icons": "^16.39.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "yaml": "^2.9.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

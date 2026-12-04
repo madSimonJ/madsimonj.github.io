@@ -1,0 +1,13 @@
+# Booked appearances. Add new ones with an ISO date (YYYY-MM-DD).
+# Anything dated in the future is listed under "Upcoming"; once the date passes it moves to "Past appearances"
+# automatically the next time the site is built (the deploy workflow also rebuilds every Monday).
+# `talk` can be the slug of a file in content/talks to link to that talk's page.
+intro: >-
+  For some reason people see me speaking and keep asking me to do it again.  Not sure why, but I won't question, as I love to get out.  The following is a list of the talks and conferences I'm booked in to appear in future:
+
+appearances:
+  - { title: Functional Programming in C#, talk: functional-csharp, event: .NET Liverpool, date: 2022-11-29 }
+  - { title: Functional Programming in C#, talk: functional-csharp, event: Derby Devs, date: 2022-11-30 }
+  - { title: "Hacking C#: Development for the Truly Lazy", talk: hacking-csharp, event: Milton Keynes .NET, date: 2023-01-10 }
+  - { title: Functional Programming in C#, talk: functional-csharp, event: NDC London, date: 2023-01-25 }
+  - { title: Pride & Prejudice & C#, talk: pride-and-prejudice-and-csharp, event: NDC London, date: 2023-01-26 }
