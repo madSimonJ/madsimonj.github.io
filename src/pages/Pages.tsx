@@ -198,11 +198,16 @@ function AppearanceList({ items }: { items: Appearance[] }) {
     <ul className="event-list" role="list">
       {items.map((a, i) => {
         const talk = a.talk ? getTalk(a.talk) : undefined;
+        const event = a.url ? <a href={a.url}>{a.event}</a> : a.event;
         return (
           <li key={i}>
-            <strong>{talk ? <Link to={`/talks/${talk.slug}`}>{a.title}</Link> : a.title}</strong>
-            {' '}- {a.url ? <a href={a.url}>{a.event}</a> : a.event}
-            {a.location && <> ({a.location})</>} - <time dateTime={a.date}>{formatDate(a.date)}</time>
+            {a.title ? (
+              <><strong>{talk ? <Link to={`/talks/${talk.slug}`}>{a.title}</Link> : a.title}</strong> - {event}</>
+            ) : (
+              <strong>{event}</strong>
+            )}
+            {a.location && <> ({a.location})</>}
+            {' '}- {a.date ? <time dateTime={a.date}>{formatDate(a.date)}</time> : 'Date to be confirmed'}
           </li>
         );
       })}

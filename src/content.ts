@@ -33,7 +33,8 @@ export interface PostMeta {
 }
 
 export interface Podcast { podcast: string; episode?: number; title: string; date: string; url: string }
-export interface Appearance { title: string; talk?: string; event: string; date: string; location?: string; url?: string }
+/** `date` is YYYY-MM-DD or YYYY-MM; leave it out when the date isn't set yet. */
+export interface Appearance { title?: string; talk?: string; event: string; date?: string; location?: string; url?: string }
 
 type MdModule = { frontmatter: Record<string, unknown>; html: string };
 
@@ -105,12 +106,19 @@ export const podcasts = [...pd.episodes].sort((a, b) => String(b.date).localeCom
 
 const ad = appearanceData as { intro: string; appearances: Appearance[] };
 export const appearancesIntro = ad.intro;
-const sortedAppearances = [...ad.appearances].sort((a, b) => String(a.date).localeCompare(String(b.date)));
-export const upcomingAppearances = sortedAppearances.filter((a) => String(a.date) >= buildDate);
-export const pastAppearances = sortedAppearances.filter((a) => String(a.date) < buildDate).reverse();
+const appearances = ad.appearances.map((a) => ({ ...a, date: a.date == null ? undefined : String(a.date) }));
+// Undated bookings sort after dated ones. A month-only date counts as upcoming until that month is over.
+const sortKey = (a: Appearance) => a.date ?? '9999';
+const isUpcoming = (a: Appearance) => !a.date || a.date >= buildDate.slice(0, a.date.length);
+const sortedAppearances = [...appearances].sort((a, b) => sortKey(a).localeCompare(sortKey(b)));
+export const upcomingAppearances = sortedAppearances.filter(isUpcoming);
+export const pastAppearances = sortedAppearances.filter((a) => !isUpcoming(a)).reverse();
 
 // ---------- Helpers ----------
-export const formatDate = (iso: string, style: 'long' | 'short' = 'long') =>
-  new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-GB', {
-    day: 'numeric', month: style === 'long' ? 'long' : 'short', year: 'numeric', timeZone: 'UTC',
+/** Formats YYYY-MM-DD as "2 January 2023", or YYYY-MM as "January 2023". */
+export const formatDate = (iso: string, style: 'long' | 'short' = 'long') => {
+  const monthOnly = iso.length === 7;
+  return new Date(`${monthOnly ? `${iso}-01` : iso}T12:00:00Z`).toLocaleDateString('en-GB', {
+    day: monthOnly ? undefined : 'numeric', month: style === 'long' ? 'long' : 'short', year: 'numeric', timeZone: 'UTC',
   });
+};

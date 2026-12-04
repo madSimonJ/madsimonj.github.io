@@ -1,13 +1,61 @@
-# Booked appearances. Add new ones with an ISO date (YYYY-MM-DD).
+# Speaking appearances, newest first.
 # Anything dated in the future is listed under "Upcoming"; once the date passes it moves to "Past appearances"
 # automatically the next time the site is built (the deploy workflow also rebuilds every Monday).
-# `talk` can be the slug of a file in content/talks to link to that talk's page.
+#
+#   date      YYYY-MM-DD, or YYYY-MM if only the month is known. Leave it out if the date isn't set yet.
+#   title     the talk given (optional)
+#   talk      slug of a file in content/talks, to link to that talk's page (optional)
+#   location  city and country, or Virtual (optional)
+#   url       the event's website (optional)
 intro: >-
   For some reason people see me speaking and keep asking me to do it again.  Not sure why, but I won't question, as I love to get out.  The following is a list of the talks and conferences I'm booked in to appear in future:
 
 appearances:
-  - { title: Functional Programming in C#, talk: functional-csharp, event: .NET Liverpool, date: 2022-11-29 }
-  - { title: Functional Programming in C#, talk: functional-csharp, event: Derby Devs, date: 2022-11-30 }
+  - { event: Azure User Group Sweden, url: "https://www.meetup.com/azureusergroupsundsvallsverige/" }
+  - { event: Dot Net Liverpool, url: "https://www.dotnetliverpool.org.uk/", location: "Liverpool, UK", date: 2026-07 }
+  - { event: NDC Copenhagen 2026, url: "https://ndccopenhagen.com/", location: "Copenhagen, Denmark", date: 2026-06 }
+  - { event: "ADC, WDC, DPC 2026", url: "https://dawn.tech/evenementen-publicaties", location: "Amsterdam, The Netherlands", date: 2026-03 }
+  - { event: NDC Manchester 2025 - AI & Security, url: "https://ndcmanchester.com/", location: "Manchester, UK", date: 2025-12 }
+  - { event: NDC Copenhagen Developers Festival 2025, url: "https://cphdevfest.com/", location: "Copenhagen, Denmark", date: 2025-09 }
+  - { event: AI Dev Tools Today, url: "https://github.com/codewithsimon/AI-Dev-Tools-Today", date: 2025-07 }
+  - { event: Techorama 2025 Belgium, url: "https://www.techorama.be/", location: "Antwerp, Belgium", date: 2025-05 }
+  - { event: NDC Oslo 2025, url: "https://ndcoslo.com/", location: "Oslo, Norway", date: 2025-05 }
+  - { event: SDD 2025, url: "https://sddconf.com/", location: "London, UK", date: 2025-05 }
+  - { event: Appdevcon 2025, url: "https://appdevcon.nl/", location: "Amsterdam, The Netherlands", date: 2025-03 }
+  - { event: NDC Security 2025, url: "https://ndc-security.com/", location: "Oslo, Norway", date: 2025-01 }
+  - { event: Øredev 2024, url: "https://oredev.org/", location: "Malmö, Sweden", date: 2024-11 }
+  - { event: NDC Porto 2024, url: "https://ndcporto.com/", location: "Porto, Portugal", date: 2024-10 }
+  - { event: .NET DeveloperDays 2024 Berlin, url: "https://developerdays.eu/berlin/", location: "Berlin, Germany", date: 2024-06 }
+  - { event: Techorama 2024 Belgium, url: "https://www.techorama.be/", location: "Antwerp, Belgium", date: 2024-05 }
+  - { event: DDD South West 2024, url: "https://dddsouthwest.com/", location: "Bristol, UK", date: 2024-04 }
+  - { event: Global Azure London 2024, url: "https://globalazure.net/", location: "London, UK", date: 2024-04 }
+  - { event: Rome .NET Conference 2024, url: "https://www.dotnetconf.it/", location: "Rome, Italy", date: 2024-03 }
+  - { event: Appdevcon 2024, url: "https://appdevcon.nl/", location: "Amsterdam, The Netherlands", date: 2024-03 }
+  - { event: DDD North 2024, url: "https://www.dddnorth.co.uk/", location: "Hull, UK", date: 2024-03 }
+  - { event: Build Stuff 2023 Lithuania, url: "https://buildstuff.events/", location: "Vilnius, Lithuania", date: 2023-11 }
+  - { event: Copenhagen Developers Festival 2023, url: "https://cphdevfest.com/", location: "Copenhagen, Denmark", date: 2023-08 }
+  - { event: Azure Lowlands 2023, url: "https://www.azurelowlands.nl/", location: "Utrecht, The Netherlands", date: 2023-06 }
+  - { event: DevSum 2023, url: "https://www.devsum.se/", location: "Stockholm, Sweden", date: 2023-05 }
+  - { event: Appdevcon / Endpointcon 2023, url: "https://appdevcon.nl/", location: "Amsterdam, The Netherlands", date: 2023-05 }
+  - { event: DDD South West 2023, url: "https://dddsouthwest.com/", location: "Bristol, UK", date: 2023-04 }
+  - { event: MiXiT 2023, url: "https://mixitconf.org/", location: "Lyon, France", date: 2023-04 }
+  - { event: WeAreDevelopers Live 2023 (Season 5), url: "https://www.wearedevelopers.com/live", location: Virtual, date: 2023-04 }
+  - { title: Pride & Prejudice & C#, talk: pride-and-prejudice-and-csharp, event: NDC London, url: "https://ndclondon.com/", location: "London, UK", date: 2023-01-26 }
+  - { title: Functional Programming in C#, talk: functional-csharp, event: NDC London, url: "https://ndclondon.com/", location: "London, UK", date: 2023-01-25 }
   - { title: "Hacking C#: Development for the Truly Lazy", talk: hacking-csharp, event: Milton Keynes .NET, date: 2023-01-10 }
-  - { title: Functional Programming in C#, talk: functional-csharp, event: NDC London, date: 2023-01-25 }
-  - { title: Pride & Prejudice & C#, talk: pride-and-prejudice-and-csharp, event: NDC London, date: 2023-01-26 }
+  - { title: Functional Programming in C#, talk: functional-csharp, event: Derby Devs, date: 2022-11-30 }
+  - { title: Functional Programming in C#, talk: functional-csharp, event: .NET Liverpool, date: 2022-11-29 }
+  - { title: Down the Oregon Trail with Functional C#, talk: oregon-trail, event: .NET Conf 2022, url: "https://www.dotnetconf.net/", location: Virtual, date: 2022-11-08 }
+  - { title: Down the Oregon Trail with Functional C#, talk: oregon-trail, event: NDC Oslo 2022, url: "https://ndcoslo.com/", location: "Oslo, Norway", date: 2022-09-30 }
+  - { title: Down the Oregon Trail with Functional C#, talk: oregon-trail, event: NDC Melbourne 2022, url: "https://ndcmelbourne.com/", location: "Melbourne, Australia", date: 2022-06-22 }
+  - { title: "Hacking C#: Development for the Truly Lazy", talk: hacking-csharp, event: NDC Copenhagen 2022, url: "https://ndccopenhagen.com/", location: "Copenhagen, Denmark", date: 2022-06-01 }
+  - { title: Functional Programming in C#, talk: functional-csharp, event: NDC Porto 2022, url: "https://ndcporto.com/", location: "Porto, Portugal", date: 2022-04-28 }
+  - { event: Rome .NET Conference 2022, url: "https://www.dotnetconf.it/", date: 2022-03 }
+  - { title: Functional Programming in C#, talk: functional-csharp, event: .NET Zurich User Group, url: "https://www.meetup.com/dotnet-zurich/", location: Virtual, date: 2022-02-28 }
+  - { title: SOLID Principles in 5 Nightmares, talk: solid-principles-in-5-nightmares, event: DDD 2021, url: "https://developerdeveloperdeveloper.com/", location: "Reading, UK", date: 2021-11-27 }
+  - { title: SOLID Principles in 5 Nightmares, talk: solid-principles-in-5-nightmares, event: DDD East Midlands Conference 2021, url: "https://www.dddeastmidlands.com/", location: "Nottingham, UK", date: 2021-10-02 }
+  - { title: Pride & Prejudice and C#, talk: pride-and-prejudice-and-csharp, event: DDD 2020, url: "https://developerdeveloperdeveloper.com/", location: Virtual, date: 2020-12-12 }
+  - { title: Pride & Prejudice and C#, talk: pride-and-prejudice-and-csharp, event: NE RPC, url: "https://ne-rpc.co.uk/", location: Virtual, date: 2020-06-19 }
+  - { title: Functional Programming in C#, talk: functional-csharp, event: NDC Oslo 2020, url: "https://ndcoslo.com/", location: Virtual, date: 2020-06-11 }
+  - { title: "Hacking C#: Development for the Truly Lazy", talk: hacking-csharp, event: DDD North 2020, url: "https://www.dddnorth.co.uk/", location: "Hull, UK", date: 2020-02-29 }
+  - { title: "Hacking C#: Development for the Truly Lazy", talk: hacking-csharp, event: DDD East Midlands Limited 2019, url: "https://www.dddeastmidlands.com/", location: "Nottingham, UK", date: 2019-10-26 }
