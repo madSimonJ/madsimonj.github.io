@@ -2,7 +2,8 @@
 title: "Functional Programming Made Simple"
 order: 8
 summary: "Where functional programming came from, and what all its strange-sounding terminology actually means, in plain terms."
-presentedAt: []
+presentedAt:
+  - { event: NDC Copenhagen 2026, url: "https://ndccopenhagen.com/", location: "Copenhagen, Denmark", when: 4th June 2026 }
 ---
 Functional Programming is one of the most incredible & powerful techniques a developer in any programming language can posess. It gives you a codebase that's more stable, better structured, easier to maintain and test, and better for understanding what your code actually does,
 

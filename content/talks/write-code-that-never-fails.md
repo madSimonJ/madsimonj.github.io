@@ -2,7 +2,10 @@
 title: "Write Code that NEVER Fails - Functional Programming With C#"
 order: 12
 summary: "How functional programming in out-of-the-box C# gives you code that is just about impossible to break in production."
-presentedAt: []
+presentedAt:
+  - { event: SDD 2025, url: "https://sddconf.com/", location: "London, UK", when: May 2025 }
+  - { event: NDC Oslo 2025, url: "https://ndcoslo.com/", location: "Oslo, Norway", when: May 2025 }
+  - { event: Techorama 2025 Belgium, url: "https://www.techorama.be/", location: "Antwerp, Belgium", when: May 2025 }
 ---
 Don't you ever get fed up of code failures in production? The infamous Null Reference Exception alone must be responsible for a large percentage of production issues.
 

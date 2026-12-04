@@ -2,7 +2,14 @@
 title: "From Ancient Greeks to Modern Geeks - Basic Machine Learning Algorithms"
 order: 15
 summary: "The simpler machine learning algorithms, explained from first principles with no Python required."
-presentedAt: []
+presentedAt:
+  - { event: "Developer Week '22", when: July 2022 }
+  - { event: DDD North 2024, url: "https://www.dddnorth.co.uk/", location: "Hull, UK", when: 2nd March 2024 }
+  - { event: DevConf 2024, when: October 2024 }
+  - { event: Appdevcon 2025, url: "https://appdevcon.nl/", location: "Amsterdam, The Netherlands", when: 21st March 2025 }
+  - { event: NDC Manchester 2025 - AI & Security, url: "https://ndcmanchester.com/", location: "Manchester, UK", when: 4th December 2025 }
+  - { event: Dot Net Liverpool, url: "https://www.dotnetliverpool.org.uk/", location: "Liverpool, UK", when: 28th July 2026 }
+  - { event: INIT 2026 Dev Conference, when: 26th September 2026 }
 ---
 We've all heard the hype. Machine Learning is cool! Machine Learning is Rad! It'll change the world! End Poverty! Get George R R Martin to finally finish Game of Thrones! What actually is it though?
 
