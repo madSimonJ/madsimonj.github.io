@@ -50,7 +50,7 @@ presentedAt:
 
 ### Add an upcoming appearance
 
-Add a line to `content/appearances.yaml` with an ISO date. Future dates show under **Upcoming**; once the date passes they move to **Past appearances**. The site rebuilds every Monday, so this happens on its own.
+Add a line to `content/appearances.yaml` with a date: `2026-06-12`, or `2026-06` if you only know the month. Leave the date out if it isn't set yet; it shows as "Date to be confirmed". Future dates show under **Upcoming**; once the date passes they move to **Past appearances**. The site rebuilds every Monday, so this happens on its own.
 
 ### Big images
 

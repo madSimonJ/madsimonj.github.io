@@ -7,6 +7,7 @@ import { Seo } from '../components/Seo';
 import { Markdown } from '../components/Markdown';
 import { SocialLinks } from '../components/SocialLinks';
 import { Stripes } from '../components/Stripes';
+import { TapeBorder } from '../components/TapeBorder';
 import { PostList } from './Blog';
 
 function PageHeader({ title, kicker }: { title: string; kicker?: string }) {
@@ -32,13 +33,15 @@ export function Home() {
     <>
       <Seo path="/" jsonLd={personLd} type="profile" />
       <section className="hero" aria-labelledby="hero-title">
-        <div className="hero__screen">
-          <p className="hero__prompt" aria-hidden="true">LOAD ""</p>
-          <h1 id="hero-title" className="hero__title">{site.title}<span className="cursor" aria-hidden="true">L</span></h1>
-          <p className="hero__name">{site.author}</p>
-          <p className="hero__tagline">{site.tagline}</p>
-          <Stripes className="hero__stripes" />
-        </div>
+        <TapeBorder>
+          <div className="hero__screen">
+            <p className="hero__prompt" aria-hidden="true">LOAD ""</p>
+            <h1 id="hero-title" className="hero__title">{site.title}<span className="cursor" aria-hidden="true">L</span></h1>
+            <p className="hero__name">{site.author}</p>
+            <p className="hero__tagline">{site.tagline}</p>
+            <Stripes className="hero__stripes" />
+          </div>
+        </TapeBorder>
         <SocialLinks variant="keys" className="hero__socials" />
       </section>
 
@@ -198,11 +201,16 @@ function AppearanceList({ items }: { items: Appearance[] }) {
     <ul className="event-list" role="list">
       {items.map((a, i) => {
         const talk = a.talk ? getTalk(a.talk) : undefined;
+        const event = a.url ? <a href={a.url}>{a.event}</a> : a.event;
         return (
           <li key={i}>
-            <strong>{talk ? <Link to={`/talks/${talk.slug}`}>{a.title}</Link> : a.title}</strong>
-            {' '}- {a.url ? <a href={a.url}>{a.event}</a> : a.event}
-            {a.location && <> ({a.location})</>} - <time dateTime={a.date}>{formatDate(a.date)}</time>
+            {a.title ? (
+              <><strong>{talk ? <Link to={`/talks/${talk.slug}`}>{a.title}</Link> : a.title}</strong> - {event}</>
+            ) : (
+              <strong>{event}</strong>
+            )}
+            {a.location && <> ({a.location})</>}
+            {' '}- {a.date ? <time dateTime={a.date}>{formatDate(a.date)}</time> : 'Date to be confirmed'}
           </li>
         );
       })}
